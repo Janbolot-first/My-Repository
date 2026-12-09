@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>официальный дилер Toyota</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="text-dark">
+  <header class="bg-dark-subtle">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="images/logo.png" class="img-fluid" width="198" height="58" alt="ABC-AUTO—official">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav me-lg-auto">
+            <li class="nav-item"><a class="nav-link text-dark" href="#">Подбор авто</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="#">О компании</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="#">Техцентр</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="#">Отзывы</a></li>
+            <li class="nav-item"><a class="nav-link text-dark" href="#">Контакты</a></li>
+          </ul>
+          <button type="button" class="btn btn-danger fw-bold text-uppercase mb-3 mb-lg-0" data-bs-toggle="modal" data-bs-target="#callbackModal">Обратный звонок</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container-fluid mt-5">
+      <div class="bg-body-secondary rounded-5 py-5">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="d-inline-block bg-danger text-white rounded-pill px-4 py-2 mb-4">
+                <p class="small fw-bold mb-0">Скидки до</p>
+                <p class="fs-1 fw-bold mb-0">350 000 ₽</p>
+              </div>
+              <h1 class="display-4 fw-semibold">Грандиозная распродажа Toyota</h1>
+              <p class="fs-5 fw-bold mt-4 mb-0">Получите специальную цену + подарок<br>на выбор при покупке авто</p>
+            </div>
+            <div class="col-lg-6">
+              <img src="images/main-img.png" class="img-fluid" width="710" height="500" alt="Toyota-cars">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <form class="border border-2 rounded-5 p-4" action="#" method="post">
+        <div class="row align-items-center g-3">
+          <div class="col-lg-3">
+            <p class="fs-4 fw-semibold mb-0">Получите специальную цену</p>
+          </div>
+          <div class="col-md-4 col-lg-3">
+            <label for="discountName" class="visually-hidden">Ваше имя</label>
+            <input type="text" class="form-control form-field bg-body-secondary py-2" id="discountName" name="name" placeholder="Ваше имя" required>
+          </div>
+          <div class="col-md-4 col-lg-3">
+            <label for="discountPhone" class="visually-hidden">Ваш телефон</label>
+            <input type="tel" class="form-control form-field bg-body-secondary py-2" id="discountPhone" name="phone" placeholder="Ваш телефон" required>
+          </div>
+          <div class="col-md-4 col-lg-3">
+            <button type="submit" class="btn btn-danger fw-bold text-uppercase w-100 py-2">Получить скидку</button>
+          </div>
+        </div>
+        <p class="consent-text text-secondary mt-3 mb-0">Нажимая кнопку “Получить скидку” Вы даете согласие на обработку своих <a href="#" class="text-secondary">персональных данных</a></p>
+      </form>
+    </section>
+
+    <section class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="fs-1 fw-semibold mb-4">Об автосалоне ABC</h2>
+          <p class="text-secondary mb-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi ad iste dignissimos! Laudantium dolore id neque iusto quae asperiores eveniet, nobis molestiae, et sequi magni? A atque quam quis iure quaerat tempore ut porro voluptatem culpa, hic sit itaque accusamus eius iste aliquid deserunt quia earum nesciunt, quas quae? Consequuntur temporibus eveniet itaque. Mollitia velit quibusdam neque est tempora explicabo ullam autem laborum ducimus assumenda voluptate ut itaque impedit eum ex deserunt, ratione error, maiores doloribus provident magnam, deleniti aliquid. Expedita unde numquam a dolores sint facere totam nesciunt ea.
+          </p>
+          <a href="#" class="btn btn-danger fw-bold text-uppercase px-4 py-2">Узнать больше</a>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/photo-about.jpg" class="img-fluid rounded-5 d-block ms-lg-auto" width="590" height="360" alt="ABC-employees">
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <h2 class="fs-1 fw-bold mb-5">Преимущества Toyota</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <img src="images/photo-1.jpg" class="img-fluid rounded-5 w-100" alt="Toyota-LandCruiser">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Автомобиль<br>для любых задач</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam quae blanditiis fuga ullam. Soluta error asperiores saepe autem.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/photo-2.jpg" class="img-fluid rounded-5 w-100" alt="steering-wheel">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Единый<br>корпоративный стиль</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat soluta vel dolorem tempore facere repellendus cupiditate ratione sunt.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/photo-3.jpg" class="img-fluid rounded-5 w-100" alt="cars">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Современные<br>технологичные решения</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis laudantium sapiente sit omnis deserunt commodi ratione perspiciatis in.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/photo-4.jpg" class="img-fluid rounded-5 w-100" alt="brake-glass">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Надежные запчасти от<br>производителя</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni quibusdam minima fugiat cum beatae deleniti ratione similique quia.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/photo-5.jpg" class="img-fluid rounded-5 w-100" alt="salon">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Заслуживает<br>доверия</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam assumenda asperiores tenetur ea, perferendis consectetur error ipsa pariatur.</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/photo-6.jpg" class="img-fluid rounded-5 w-100" alt="car">
+          <div class="px-3 pt-4">
+            <p class="fw-bold mb-2">Качество,<br>проверенное временем</p>
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui voluptatum iusto tenetur quos est aliquam modi obcaecati ullam nesciunt.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <h3 class="fs-1 fw-bold mb-5">Отзывы</h3>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <div class="bg-body-secondary rounded-5 p-4 h-100 d-flex flex-column">
+            <img src="images/person-1.jpg" class="img-fluid rounded-circle d-block mx-auto mb-4" width="200" height="200" alt="sergaiy-vasiliev">
+            <h4 class="fs-5 fw-bold">Сергей Васильев</h4>
+            <p class="text-secondary">«Я нахожусь в салоне ALTERA, всем советую, хороший коллектив, добрые люди, приветствуют, это не обман, вам гарантия 100 % точно, чисто от меня, приезжайте! Мы приехали приобрести автомобиль в салон ALTERA…</p>
+            <a href="#" class="review-link align-self-start mt-auto py-2 ps-3 bg-secondary-subtle text-dark small fw-bold rounded-pill text-decoration-none">Подробнее</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="bg-body-secondary rounded-5 p-4 h-100 d-flex flex-column">
+            <img src="images/person-2.jpg" class="img-fluid rounded-circle d-block mx-auto mb-4" width="200" height="200" alt="anastasia">
+            <h4 class="fs-5 fw-bold">Анастасия Селезнева</h4>
+            <p class="text-secondary">Посетила автосалон и была впечатлена выбором автомобилей и уровнем обслуживания. Консультант быстро помог подобрать машину под мои запросы!</p>
+            <a href="#" class="review-link align-self-start mt-auto py-2 ps-3 bg-secondary-subtle text-dark small fw-bold rounded-pill text-decoration-none">Подробнее</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="bg-body-secondary rounded-5 p-4 h-100 d-flex flex-column">
+            <img src="images/person-3.jpg" class="img-fluid rounded-circle d-block mx-auto mb-4" width="200" height="200" alt="victoria">
+            <h4 class="fs-5 fw-bold">Виктория Колесникова</h4>
+            <p class="text-secondary">Прежде, чем приехать в дилерский центр, мы опирались на реальные отзывы после обслуживания клиентов. Оказались приятно удивлены качеством обслуживания и открытым диалогом о всех вариантах приобретения авто</p>
+            <a href="#" class="review-link align-self-start mt-auto py-2 ps-3 bg-secondary-subtle text-dark small fw-bold rounded-pill text-decoration-none">Подробнее</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row gy-3">
+        <div class="col-sm-6 col-lg-auto me-lg-5">
+          <div class="footer-icon footer-icon-phone">
+            <a href="tel:+78005519431" class="d-block text-white text-decoration-none">+7 (800) 551-94-31</a>
+            <a href="tel:+74952921867" class="d-block text-white text-decoration-none">+7 (495) 292-18-67</a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg">
+          <p class="footer-icon footer-icon-clock mb-0">Ежедневно с 08:00 до 21:00</p>
+        </div>
+        <div class="col-lg-auto">
+          <p class="mb-1">Россия, Москва, 38КМ МКАД, 6Бс1</p>
+          <a href="#" class="fs-5 text-danger">Схема проезда</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-5">
+        <div class="modal-header border-0">
+          <h3 class="modal-title fs-4 fw-semibold" id="callbackModalLabel">Обратный звонок</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">
+          <form action="#" method="post">
+            <div class="mb-3">
+              <label for="callbackName" class="form-label">Ваше имя</label>
+              <input type="text" class="form-control form-field bg-body-secondary py-2" id="callbackName" name="name" placeholder="Ваше имя" required>
+            </div>
+            <div class="mb-4">
+              <label for="callbackPhone" class="form-label">Ваш телефон</label>
+              <input type="tel" class="form-control form-field bg-body-secondary py-2" id="callbackPhone" name="phone" placeholder="Ваш телефон" required>
+            </div>
+            <button type="submit" class="btn btn-danger fw-bold text-uppercase w-100 py-2">Заказать звонок</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
