@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Renault Magnum",
+    "driver": "",
+    "state": "on_route"
+  },
+  {
+    "id": 2,
+    "name": "Volvo FH12",
+    "driver": "",
+    "state": "on_repair"
+  },
+  {
+    "id": 3,
+    "name": "DAF XF",
+    "driver": "",
+    "state": "on_repair"
+  }
+]
