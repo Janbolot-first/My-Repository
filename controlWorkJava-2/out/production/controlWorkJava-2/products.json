@@ -1,0 +1,29 @@
+[
+  {
+    "id": "LOT-1",
+    "name": "Старинная лампа",
+    "price": 200.0,
+    "honoraryCode": "",
+    "state": "in_stock",
+    "initialPrice": 200.0,
+    "priceStep": 100.0
+  },
+  {
+    "id": "LOT-2",
+    "name": "Картина на холсте",
+    "price": 500.0,
+    "honoraryCode": "",
+    "state": "for_sale",
+    "initialPrice": 500.0,
+    "priceStep": 150.0
+  },
+  {
+    "id": "LOT-3",
+    "name": "Карманные часы",
+    "price": 1200.0,
+    "honoraryCode": "abc123",
+    "state": "sold",
+    "initialPrice": 800.0,
+    "priceStep": 200.0
+  }
+]
