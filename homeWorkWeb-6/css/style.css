@@ -1,0 +1,50 @@
+.ut-body {
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 0.025em;
+}
+
+.ut-header {
+  background-color: #f0f0f0;
+}
+
+.ut-container {
+  max-width: 1224px;
+}
+
+.ut-container-f {
+  max-width: 724px;
+}
+
+.my-formm {
+  height: 190px;
+  resize: vertical;
+}
+
+.my-col {
+  width: 29%;
+}
+
+.ut-search {
+  height: 45px;
+}
+
+.ut-input::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.ut-select:invalid {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.ut-card {
+  box-shadow: rgba(0, 0, 0, 0.08);
+}
+
+.ut-card:hover {
+  transform: translateY(-4px);
+  box-shadow: rgba(0, 0, 0, 0.15);
+}
+
+.ut-fs-12 {
+  font-size: 12px;
+}
