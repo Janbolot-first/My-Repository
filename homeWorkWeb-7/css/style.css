@@ -1,0 +1,32 @@
+body{
+  font-family: "Raleway",  sans-serif;
+  font-optical-sizing: auto;
+}
+
+.bg-orange{
+  background-color: #F05A00 !important;
+}
+
+.navbar-toggler{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.ir-btn-orange {
+  --bs-btn-color: #fff !important;
+  --bs-btn-bg: #F05A00 !important;
+  --bs-btn-border-color: #F05A00 !important;
+}
+
+.ir-btn-outline-orange {
+  --bs-btn-color: #F05A00 !important;
+  --bs-btn-border-color: #F05A00 !important;
+}
+
+.ir-text-orange {
+  color: #F05A00 !important;
+}
+
+.ir-phone {
+  font-size: 18px;
+}
